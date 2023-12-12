@@ -1,0 +1,1 @@
+Here we present all technical details about the Smart Droplets digital twin framework. 

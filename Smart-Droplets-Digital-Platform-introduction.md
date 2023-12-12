@@ -1,0 +1,1 @@
+This is where we describe the Smart Droplets Digital Platform in general terms.

@@ -12,9 +12,13 @@ Smart Droplets aims to leverage contemporary techniques and technologies in AI, 
 
 Smart Droplets seamlessly fuses both physical and software components in order to achieve its goals of optimizing chemical use during agricultural operations. In general, robotic components include retrofit tractors and sprayers, while intelligent components such as Digital Twins and the Data Management Platform represent the software components of the system. 
 
-Smart systems which are in use in agriculture generate large amount of data. Smart Droplets focuses on the management of __heterogeneous data streams__ (field data, legacy data, third party weather data...) and their high performance processing. Additionally, the Data Management Platform support the exchange of data between 
+Smart systems which are in use in agriculture generate large amount of data. Smart Droplets focuses on the management of __heterogeneous data streams__ (field data, legacy data, third party weather data...) and their high performance processing. Additionally, the Data Management Platform solves the problem of interoperability between various subsystems by serving as an interoperability hub through the use of ontologies/vocabularies, and by providing data adapters to these systems. The image below represents a high level architecture overview of the involved systems.
 
 ![Smart Droplets Architecture](https://drive.google.com/uc?id=1iZGs1vLDYWrLsc7A23JYnEJgr6-DyvVe)
+
+
+
+# Vocabulary
 
 # Useful Link
 

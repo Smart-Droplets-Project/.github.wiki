@@ -2,6 +2,9 @@ This is a public Wiki page dedicated to the [Smart Droplets project](https://sma
 
 # Project Goals
 
-
+# Architecture & Components
 
 ![Smart Droplets Architecture](https://drive.google.com/uc?id=1iZGs1vLDYWrLsc7A23JYnEJgr6-DyvVe)
+
+# Useful Link
+

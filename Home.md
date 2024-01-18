@@ -20,9 +20,19 @@ Smart systems which are in use in agriculture generate large amount of data. Sma
 
 ![Smart Droplets Architecture](https://drive.google.com/uc?id=1iZGs1vLDYWrLsc7A23JYnEJgr6-DyvVe)
 
-SD includes components in both the edge and the cloud, with data pipelines set up between them. 
+SD includes components in both the edge and the cloud, with data pipelines set up between them, from which the following functional components can be defined:
 
-# Vocabulary
+* Data Connectors - They integrate heterogeneous data streams in both the upstream and downstream directions. This layer introduces interoperability between SD and third party systems.
+
+* Data Warehouse - A set of databased used to store information relevant to digital twins. 
+
+* Digital Twins & AI - Digital Twin framework used for AI predictions and simulations in the cloud. 
+
+* Security & Data Protection - Authentication and access control.
+
+* SD Dashboard - A Web-based dashboard used for data visualisation and management.
+
+# Interoperability & Vocabulary
 
 # Useful Links
 

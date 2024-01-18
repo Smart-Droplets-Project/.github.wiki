@@ -6,6 +6,10 @@ This GitHub Project & Wiki present a collection of software components developed
 
 Smart Droplets aims to leverage contemporary techniques and technologies in AI, ML, Big Data, Digital Twins, and Robotics in order to advance hardware and software capabilities during chemical application, the goal being to meet sustainability goals set by the EU. 
 
+# Project Partners
+
+All of the partners involved in the Smart Droplets project are listed on the [Smart Droplets website](https://smartdroplets.eu/meet-our-partners-3/).
+
 # Table of Contents
 
 # Architecture & Components
@@ -16,7 +20,7 @@ Smart systems which are in use in agriculture generate large amount of data. Sma
 
 ![Smart Droplets Architecture](https://drive.google.com/uc?id=1iZGs1vLDYWrLsc7A23JYnEJgr6-DyvVe)
 
-
+SD includes components in both the edge and the cloud, with data pipelines set up between them. 
 
 # Vocabulary
 

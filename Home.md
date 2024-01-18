@@ -24,5 +24,18 @@ SD includes components in both the edge and the cloud, with data pipelines set u
 
 # Vocabulary
 
-# Useful Link
+# Useful Links
+
+[Smart Droplets website](https://smartdroplets.eu/)
+
+[Smart Droplets on X](https://twitter.com/SmartDroplets)
+
+[Smart Droplets on Facebook](https://www.facebook.com/SmartDroplets/)
+
+[Smart Droplets on LinkedIn](https://www.linkedin.com/showcase/83491885)
+
+[Smart Droplets on YouTube](https://www.youtube.com/channel/UC4el1fcol5HBhXLvMfAWdvA)
+
+[Smart Droplets on SlideShare](https://www.slideshare.net/SmartDroplets)
+
 

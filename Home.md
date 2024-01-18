@@ -42,6 +42,8 @@ A key component of the Data Management Platform is the [Orion Context Broker](ht
 
 A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), maintained as well by the FIWARE organization, is introduced to the SD system in order to facilitate the seamless communication of contextual data. The various edge and cloud systems map their internal data representations to the vocabulary defined in the SD project, following which the data is formatted according to the NGSI-LD standard and communicated with the CB. This mapping and formatting of data prior to communication is done by Data Connectors for each subsystem.
 
+![Edge Component Data Mapping](https://drive.google.com/uc?id=1Kfe385os_Tvg3beTT7hdt1sgwzNHN_Wd)
+
 
 # Useful Links
 

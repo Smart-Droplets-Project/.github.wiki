@@ -44,6 +44,7 @@ A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), 
 
 ![Edge Component Data Mapping](https://drive.google.com/uc?id=15q9RHoyPrpyGq4tBlYwhO0kTQjYAb90k)
 
+You can find detailed explanations and examples in the section on __TODO: LINK TO RELEVANT SECTON__.
 
 # Useful Links
 

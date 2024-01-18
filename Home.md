@@ -32,7 +32,16 @@ SD includes components in both the edge and the cloud, with data pipelines set u
 
 * SD Dashboard - A Web-based dashboard used for data visualisation and management.
 
+This Wiki is structured in such a way to cover the key technical functional components, accompanied by examples and additional utility and setup scripts. 
+
 # Interoperability & Vocabulary
+
+The Data Management Platform of the SD project represents the core interoperability component of the system. It is concerned with storage and seamless communication of data between collaborating edge and cloud systems. It does so by acting as an interoperability hub for these systems, defining and enforcing a __standardized communication protocol__ and __vocabulary__. 
+
+A key component of the Data Management Platform is the [Orion Context Broker](https://github.com/telefonicaid/fiware-orion), maintained by the [FIWARE organization](https://www.fiware.org/). The CB is used for management of contextual data, and is compliant with the [NGSI-LD](https://fiware-datamodels.readthedocs.io/en/stable/ngsi-ld_howto/) API and information model. All components of the SD system wishing to communicate contextual agricultural data can do so in a standardized way through the CB, formatting the data according to the NGSI-LD standard. 
+
+A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), maintained as well by the FIWARE organization, is introduced to the SD system in order to facilitate the seamless communication of contextual data. The various edge and cloud systems map their internal data representations to the vocabulary defined in the SD project, following which the data is formatted according to the NGSI-LD standard and communicated with the CB. This mapping and formatting of data prior to communication is done by Data Connectors for each subsystem.
+
 
 # Useful Links
 

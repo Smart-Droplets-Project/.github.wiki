@@ -1,14 +1,33 @@
 A domain model defines the conceptual entities and the problem domain, which in Smart Droplets is Agriculture. This page summarizes key entities represented in the platform, their common representation and communication pathways through the system.
 
-# NGSI-LD
+# NGSI-LD Data Structure & APIs
 
 [Next Generation Service Interface – Linked Data (NGSI-LD)](http://ngsi-ld-tutorials.readthedocs.io/en/latest/) enables syntactic interoperability between SD systems. NGSI-LD is both a standardized data model and an interface specification designed for managing and exchanging structured contextual data, developed and managed by the [FIWARE organization](https://www.fiware.org/).
 
-# Data Management Platform APIs
-
 # Smart Data Models
 
+Some general smart data models from agriculture and robotics incorporated into the SD platform are listed in the table below.
+
+| __Smart Droplets Entity__ | __Smart Data Model Equivalent__|
+| -------- | ------- |
+| Farm | [AgriFarm](https://smartdatamodels.org/dataModel.Agrifood/AgriFarm)    |
+| Field | [AgriParcel](https://smartdatamodels.org/dataModel.Agrifood/AgriParcel)     |
+| Crop | [AgriCrop](https://smartdatamodels.org/dataModel.Agrifood/AgriCrop)    |
+| Pest | [AgriPest](https://smartdatamodels.org/dataModel.Agrifood/AgriPest)    |
+| Weed | N/A (To Be Extended)    |
+| Pesticide Application | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
+| Irrigation Event | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
+| Fertilization | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
+| Sowing / Harvest | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
+| Sensor Reading | [DeviceMeasurement](https://smartdatamodels.org/dataModel.Device/DeviceMeasurement)    |
+| Autonomous Tractor | [Vehicle](https://smartdatamodels.org/dataModel.Transportation/Vehicle)    |
+| Autonomous Tractor Movement Commands | [CommandMessage](https://smartdatamodels.org/dataModel.AutonomousMobileRobot/CommandMessage)    |
+| Autonomous Robot State | [StateMessage](https://smartdatamodels.org/dataModel.AutonomousMobileRobot/StateMessage)    |
+
 # Smart Droplets Domain Model Overview
+
+![Smart Droplets Class Diagram](https://drive.google.com/uc?id=1EawygtElsJoWv9Se4E2sLanEbYgtNkWe)
+
 
 # Field System Integrations
 

@@ -46,11 +46,21 @@ A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), 
 
 You can find detailed explanations and examples in the section on __TODO: LINK TO RELEVANT SECTON__.
 
-| Month    | Savings |
+| Smart Droplets Entity | Smart Data Model Equivalent |
 | -------- | ------- |
-| January  | $250    |
-| February | $80     |
-| March    | $420    |
+| Farm | [AgriFarm](https://smartdatamodels.org/dataModel.Agrifood/AgriFarm)    |
+| Field | [AgriParcel](https://smartdatamodels.org/dataModel.Agrifood/AgriParcel)     |
+| Crop | [AgriCrop](https://smartdatamodels.org/dataModel.Agrifood/AgriCrop)    |
+| Pest | [AgriPest](https://smartdatamodels.org/dataModel.Agrifood/AgriPest)    |
+| Weed | N/A (To Be Extended)    |
+| Pesticide Application | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
+| Irrigation Event | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
+| Fertilization | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
+| Sowing / Harvest | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
+| Sensor Reading | [DeviceMeasurement](https://smartdatamodels.org/dataModel.Device/DeviceMeasurement)    |
+| Autonomous Tractor | [Vehicle](https://smartdatamodels.org/dataModel.Transportation/Vehicle)    |
+| Autonomous Tractor Movement Commands | [CommandMessage](https://smartdatamodels.org/dataModel.AutonomousMobileRobot/CommandMessage)    |
+| Autonomous Robot State | [StateMessage](https://smartdatamodels.org/dataModel.AutonomousMobileRobot/StateMessage)    |
 
 
 # Useful Links

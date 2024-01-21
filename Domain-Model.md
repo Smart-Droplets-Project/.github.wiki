@@ -1,6 +1,8 @@
-This page describes the Smart Droplets Domain Model
+A domain model defines the conceptual entities and the problem domain, which in Smart Droplets is Agriculture. This page summarizes key entities represented in the platform, their common representation and communication pathways through the system.
 
 # NGSI-LD
+
+[Next Generation Service Interface – Linked Data (NGSI-LD)](http://ngsi-ld-tutorials.readthedocs.io/en/latest/) enables syntactic interoperability between SD systems. NGSI-LD is both a standardized data model and an interface specification designed for managing and exchanging structured contextual data, developed and managed by the [FIWARE organization](https://www.fiware.org/).
 
 # Data Management Platform APIs
 

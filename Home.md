@@ -46,7 +46,7 @@ A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), 
 
 You can find detailed explanations and examples in the section on __TODO: LINK TO RELEVANT SECTON__.
 
-| Smart Droplets Entity | Smart Data Model Equivalent |
+| __Smart Droplets Entity__ | __Smart Data Model Equivalent__|
 | -------- | ------- |
 | Farm | [AgriFarm](https://smartdatamodels.org/dataModel.Agrifood/AgriFarm)    |
 | Field | [AgriParcel](https://smartdatamodels.org/dataModel.Agrifood/AgriParcel)     |

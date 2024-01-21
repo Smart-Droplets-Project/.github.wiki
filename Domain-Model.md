@@ -26,6 +26,8 @@ Some general smart data models from agriculture and robotics incorporated into t
 
 # Smart Droplets Domain Model Overview
 
+The SD domain model covers numerous entities. These entities and their relationships are described by the class diagram below. Most of them are covered by the vocabulary set in place by the Smart Data Models covering agrifood, robotics, sensing, etc.
+
 ![Smart Droplets Class Diagram](https://drive.google.com/uc?id=1EawygtElsJoWv9Se4E2sLanEbYgtNkWe)
 
 

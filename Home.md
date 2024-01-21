@@ -46,6 +46,8 @@ A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), 
 
 You can find detailed explanations and examples in the section on __TODO: LINK TO RELEVANT SECTON__.
 
+The SD system handles entities in the agriculture and robotics domains. A vast majority of these entities are already defined in the Smart Data Models vocabulary. The mapping is listed in the table below.
+
 | __Smart Droplets Entity__ | __Smart Data Model Equivalent__|
 | -------- | ------- |
 | Farm | [AgriFarm](https://smartdatamodels.org/dataModel.Agrifood/AgriFarm)    |

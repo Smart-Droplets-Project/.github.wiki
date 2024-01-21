@@ -31,6 +31,10 @@ Some general smart data models from agriculture and robotics incorporated into t
 
 # Field System Integrations
 
+The Smart Droplets platform consists of multiple field systems, all covering specific areas of interest like navigation, precision spraying, and intelligent decision making. Each of the field systems defines a unique interface with specific data flows in both upstream and downstream.
+
+Below is a list of all field systems with their I/O mappings, along with general information on each of them. Specifics for each of the field systems can be found on their dedicated project wiki page.
+
 ## Autonomous Tractors
 
 The autonomous tractors handle movement operation on the field. Movement commands are supplied by the cloud intelligence components and consist of navigation instruction in the form of lines defined through coordinates. These lines define a broad task which should be accomplished by the autonomous field system, while on-board components handle fine tasks like object detection and avoidance.  

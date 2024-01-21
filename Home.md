@@ -44,7 +44,7 @@ A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), 
 
 ![Edge Component Data Mapping](https://drive.google.com/uc?id=15q9RHoyPrpyGq4tBlYwhO0kTQjYAb90k)
 
-You can find detailed explanations and examples in the section on __TODO: LINK TO RELEVANT SECTON__.
+You can find detailed explanations and examples in the section in the [context broker examples repository](https://github.com/Smart-Droplets-Project/contextBrokerExamples) of the Smart Droplets project.
 
 The SD system handles entities from multiple different domains. Consequently, multiple Smart Data Model vocabularies are in use: [agricultural](https://github.com/smart-data-models/SmartAgrifood), [smart sensing](https://github.com/smart-data-models/Smart-Sensoring), and [smart robotics](https://github.com/smart-data-models/SmartRobotics). A vast majority of these entities are already defined in the Smart Data Models vocabulary. The mapping is listed in the table below.
 

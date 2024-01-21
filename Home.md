@@ -46,6 +46,13 @@ A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), 
 
 You can find detailed explanations and examples in the section on __TODO: LINK TO RELEVANT SECTON__.
 
+| Month    | Savings |
+| -------- | ------- |
+| January  | $250    |
+| February | $80     |
+| March    | $420    |
+
+
 # Useful Links
 
 [Smart Droplets website](https://smartdroplets.eu/)

@@ -33,7 +33,7 @@ The SD domain model covers numerous entities. These entities and their relations
 
 # Field System Integrations
 
-The Smart Droplets platform consists of multiple field systems, all covering specific areas of interest like navigation, precision spraying, and intelligent decision making. Each of the field systems defines a unique interface with specific data flows in both upstream and downstream.
+The Smart Droplets platform consists of multiple field systems, all covering specific areas of interest like navigation, precision spraying, and intelligent decision making. Each of the field systems defines a unique interface with specific data flows in both upstream and downstream. Data in both direction flows through the main interoperability component &ndash; the Orion Context Broker. A detailed description of this component can be found on the wiki page describing the [Data Management Platform](https://github.com/Smart-Droplets-Project/.github/wiki/Smart-Droplets-Data-Management-Platform).
 
 Below is a list of all field systems with their I/O mappings, along with general information on each of them. Specifics for each of the field systems can be found on their dedicated project wiki page.
 

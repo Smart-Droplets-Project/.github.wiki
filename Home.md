@@ -64,6 +64,7 @@ The SD system handles entities from multiple different domains. Consequently, mu
 | Autonomous Tractor Movement Commands | [CommandMessage](https://smartdatamodels.org/dataModel.AutonomousMobileRobot/CommandMessage)    |
 | Autonomous Robot State | [StateMessage](https://smartdatamodels.org/dataModel.AutonomousMobileRobot/StateMessage)    |
 
+You can find more on the topic on the [Domain Model page](https://github.com/Smart-Droplets-Project/.github/wiki/Domain-Model).
 
 # Useful Links
 

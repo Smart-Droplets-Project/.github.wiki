@@ -46,7 +46,7 @@ A shared vocabulary based on [Smart Data Models](https://smartdatamodels.org/), 
 
 You can find detailed explanations and examples in the section on __TODO: LINK TO RELEVANT SECTON__.
 
-The SD system handles entities in the agriculture and robotics domains. A vast majority of these entities are already defined in the Smart Data Models vocabulary. The mapping is listed in the table below.
+The SD system handles entities from multiple different domains. Consequently, multiple Smart Data Model vocabularies are in use: [agricultural](https://github.com/smart-data-models/SmartAgrifood), [smart sensing](https://github.com/smart-data-models/Smart-Sensoring), and [smart robotics](https://github.com/smart-data-models/SmartRobotics). A vast majority of these entities are already defined in the Smart Data Models vocabulary. The mapping is listed in the table below.
 
 | __Smart Droplets Entity__ | __Smart Data Model Equivalent__|
 | -------- | ------- |

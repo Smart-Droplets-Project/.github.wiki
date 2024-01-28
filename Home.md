@@ -12,7 +12,9 @@ All of the partners involved in the Smart Droplets project are listed on the [Sm
 
 # Table of Contents
 
-# Architecture & Components
+1. Home
+
+# 1. Architecture & Components
 
 Smart Droplets seamlessly fuses both physical and software components in order to achieve its goals of optimizing chemical use during agricultural operations. In general, robotic components include retrofit tractors and sprayers, while intelligent components such as Digital Twins and the Data Management Platform represent the software components of the system. 
 
@@ -34,7 +36,7 @@ SD includes components in both the edge and the cloud, with data pipelines set u
 
 This Wiki is structured in such a way to cover the key technical functional components, accompanied by examples and additional utility and setup scripts. 
 
-# Interoperability & Vocabulary
+# 2. Interoperability & Vocabulary
 
 The Data Management Platform of the SD project represents the core interoperability component of the system. It is concerned with storage and seamless communication of data between collaborating edge and cloud systems. It does so by acting as an interoperability hub for these systems, defining and enforcing a __standardized communication protocol__ and __vocabulary__. 
 
@@ -66,7 +68,7 @@ The SD system handles entities from multiple different domains. Consequently, mu
 
 You can find more on the topic on the [Domain Model page](https://github.com/Smart-Droplets-Project/.github/wiki/Domain-Model).
 
-# Useful Links
+# 3. Useful Links
 
 [Smart Droplets website](https://smartdroplets.eu/)
 

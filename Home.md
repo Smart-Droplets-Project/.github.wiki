@@ -5,14 +5,14 @@ This GitHub Project & Wiki present a collection of software components developed
 # Table of Contents
 
 1. Home
-2. Smart Droplets Digital Platform Introduction
-3. Domain Model
+1. Smart Droplets Digital Platform Introduction
+1. Domain Model
     1. NGSI-LD Data Structure & APIs
-    2. Smart Data Models
-    3. Smart Droplets Domain Model Overview
-    4. Field System Integrations
+    1. Smart Data Models
+    1. Smart Droplets Domain Model Overview
+    1. Field System Integrations
         1. Autonomous Tractors
-4. Smart Droplets Data Management Platform
+1. Smart Droplets Data Management Platform
     1. Data Sources
 
 # 1. Project Goals

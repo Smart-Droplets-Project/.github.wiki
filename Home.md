@@ -2,19 +2,21 @@ This is a public Wiki page dedicated to the [Smart Droplets project](https://sma
 
 This GitHub Project & Wiki present a collection of software components developed for the purpose of the project, documentation, examples, and links to relevant resources used in the project.
 
-# Project Goals
-
-Smart Droplets aims to leverage contemporary techniques and technologies in AI, ML, Big Data, Digital Twins, and Robotics in order to advance hardware and software capabilities during chemical application, the goal being to meet sustainability goals set by the EU. 
-
-# Project Partners
-
-All of the partners involved in the Smart Droplets project are listed on the [Smart Droplets website](https://smartdroplets.eu/meet-our-partners-3/).
-
 # Table of Contents
 
 1. Home
 
-# 1. Architecture & Components
+
+# 1. Project Goals
+
+Smart Droplets aims to leverage contemporary techniques and technologies in AI, ML, Big Data, Digital Twins, and Robotics in order to advance hardware and software capabilities during chemical application, the goal being to meet sustainability goals set by the EU. 
+
+# 2. Project Partners
+
+All of the partners involved in the Smart Droplets project are listed on the [Smart Droplets website](https://smartdroplets.eu/meet-our-partners-3/).
+
+
+# 3. Architecture & Components
 
 Smart Droplets seamlessly fuses both physical and software components in order to achieve its goals of optimizing chemical use during agricultural operations. In general, robotic components include retrofit tractors and sprayers, while intelligent components such as Digital Twins and the Data Management Platform represent the software components of the system. 
 
@@ -36,7 +38,7 @@ SD includes components in both the edge and the cloud, with data pipelines set u
 
 This Wiki is structured in such a way to cover the key technical functional components, accompanied by examples and additional utility and setup scripts. 
 
-# 2. Interoperability & Vocabulary
+# 4. Interoperability & Vocabulary
 
 The Data Management Platform of the SD project represents the core interoperability component of the system. It is concerned with storage and seamless communication of data between collaborating edge and cloud systems. It does so by acting as an interoperability hub for these systems, defining and enforcing a __standardized communication protocol__ and __vocabulary__. 
 
@@ -68,7 +70,7 @@ The SD system handles entities from multiple different domains. Consequently, mu
 
 You can find more on the topic on the [Domain Model page](https://github.com/Smart-Droplets-Project/.github/wiki/Domain-Model).
 
-# 3. Useful Links
+# 5. Useful Links
 
 [Smart Droplets website](https://smartdroplets.eu/)
 

@@ -5,11 +5,11 @@ This GitHub Project & Wiki present a collection of software components developed
 # Table of Contents
 
 1. Home
-    1. Project Goals
-    1. Project Partners
-    1. Architecture & Components
-    1. Interoperability & Vocabulary
-    1. Useful Links
+    1. [Project Goals](https://github.com/Smart-Droplets-Project/.github/wiki#1-project-goals)
+    1. [Project Partners](https://github.com/Smart-Droplets-Project/.github/wiki#2-project-partners)
+    1. [Architecture & Components](https://github.com/Smart-Droplets-Project/.github/wiki#3-architecture--components)
+    1. [Interoperability & Vocabulary](https://github.com/Smart-Droplets-Project/.github/wiki#4-interoperability--vocabulary)
+    1. [Useful Links](https://github.com/Smart-Droplets-Project/.github/wiki#5-useful-links)
 1. Smart Droplets Digital Platform Introduction
 1. Domain Model
     1. NGSI-LD Data Structure & APIs

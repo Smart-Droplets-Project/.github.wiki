@@ -10,15 +10,15 @@ This GitHub Project & Wiki present a collection of software components developed
     1. [Architecture & Components](https://github.com/Smart-Droplets-Project/.github/wiki#3-architecture--components)
     1. [Interoperability & Vocabulary](https://github.com/Smart-Droplets-Project/.github/wiki#4-interoperability--vocabulary)
     1. [Useful Links](https://github.com/Smart-Droplets-Project/.github/wiki#5-useful-links)
-1. Smart Droplets Digital Platform Introduction
-1. Domain Model
-    1. NGSI-LD Data Structure & APIs
-    1. Smart Data Models
-    1. Smart Droplets Domain Model Overview
-    1. Field System Integrations
-        1. Autonomous Tractors
-1. Smart Droplets Data Management Platform
-    1. Data Sources
+1. [Smart Droplets Digital Platform Introduction](https://github.com/Smart-Droplets-Project/.github/wiki/2.-Smart-Droplets-Digital-Platform-introduction)
+1. [Domain Model](https://github.com/Smart-Droplets-Project/.github/wiki/3.-Domain-Model)
+    1. [NGSI-LD Data Structure & APIs](https://github.com/Smart-Droplets-Project/.github/wiki/3.-Domain-Model#ngsi-ld-data-structure--apis)
+    1. [Smart Data Models](https://github.com/Smart-Droplets-Project/.github/wiki/3.-Domain-Model#smart-data-models)
+    1. [Smart Droplets Domain Model Overview](https://github.com/Smart-Droplets-Project/.github/wiki/3.-Domain-Model#smart-droplets-domain-model-overview)
+    1. [Field System Integrations](https://github.com/Smart-Droplets-Project/.github/wiki/3.-Domain-Model#field-system-integrations)
+        1. [Autonomous Tractors](https://github.com/Smart-Droplets-Project/.github/wiki/3.-Domain-Model#autonomous-tractors)
+1. [Smart Droplets Data Management Platform](https://github.com/Smart-Droplets-Project/.github/wiki/4.-Smart-Droplets-Data-Management-Platform)
+    1. [Digital Twin Framework]()
 
 # 1. Project Goals
 

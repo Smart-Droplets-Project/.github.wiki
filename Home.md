@@ -75,7 +75,6 @@ The SD system handles entities from multiple different domains. Consequently, mu
 | Field | [AgriParcel](https://smartdatamodels.org/dataModel.Agrifood/AgriParcel)     |
 | Crop | [AgriCrop](https://smartdatamodels.org/dataModel.Agrifood/AgriCrop)    |
 | Pest | [AgriPest](https://smartdatamodels.org/dataModel.Agrifood/AgriPest)    |
-| Weed | N/A (To Be Extended)    |
 | Pesticide Application | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
 | Irrigation Event | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |
 | Fertilization | [AgriParcelOperation](https://smartdatamodels.org/dataModel.Agrifood/AgriParcelOperation)    |

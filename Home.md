@@ -97,4 +97,8 @@ You can find more on the topic on the [Domain Model page](https://github.com/Sma
 
 [Smart Droplets on SlideShare](https://www.slideshare.net/SmartDroplets)
 
+# 6. Acknowledgments
 
+The Smart Droplets project has received funding from the European Union's Horizon research and innovation programme under grant agreement No. 101070496.
+
+[Cofunded by the EU](img/eu-cofunded.png)

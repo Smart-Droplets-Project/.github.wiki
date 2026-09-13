@@ -21,7 +21,8 @@ This GitHub Project & Wiki present a collection of software components developed
     1. [Field System Integrations](https://github.com/Smart-Droplets-Project/.github/wiki/3.-Domain-Model#field-system-integrations)
         1. [Autonomous Tractors](https://github.com/Smart-Droplets-Project/.github/wiki/3.-Domain-Model#autonomous-tractors)
 1. [Smart Droplets Data Management Platform](https://github.com/Smart-Droplets-Project/.github/wiki/4.-Smart-Droplets-Data-Management-Platform)
-    1. [Digital Twin Framework]()
+1. [Digital Twin Framework](https://github.com/Smart-Droplets-Project/.github/wiki/5.-Digital-Twin-framework)
+1. [Autonomous Retrofitted Tractors](https://github.com/Smart-Droplets-Project/.github/wiki/6.-Autonomous-Retrofitted-Tractors)
 
 # 1. Project Goals
 
